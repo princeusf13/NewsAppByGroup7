@@ -2,6 +2,14 @@
 
 A simple ASP.NET Core MVC web application that fetches and displays **live business news headlines** using the [NewsAPI](https://newsapi.org/) service.
 
+## 📸 Project Preview
+
+### 🏠 Home Page
+![Home Page](HomePage.png)
+
+### 📰 News Page
+![News Page](NewsPage.png)
+
 This project demonstrates the use of:
 - ASP.NET Core MVC architecture
 - External REST API integration
