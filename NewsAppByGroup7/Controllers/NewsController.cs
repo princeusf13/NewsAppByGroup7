@@ -16,7 +16,7 @@ namespace NewsAppByGroup7.Controllers
 
         public async Task<IActionResult> Index()
         {
-            string apiKey = "18bb7f140f7a4f8f9f22c89d329ca346"; 
+            string apiKey = ""; 
             string url = $"https://newsapi.org/v2/top-headlines?country=us&category=business&apiKey={apiKey}";
 
             var response = await _httpClient.GetAsync(url);
