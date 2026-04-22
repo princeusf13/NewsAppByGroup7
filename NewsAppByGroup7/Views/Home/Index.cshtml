@@ -1,8 +1,48 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>News App</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <style>
+        body {
+            background: linear-gradient(to right, #1f4037, #99f2c8);
+            height: 100vh;
+            margin: 0;
+        }
+
+        .hero {
+            height: 100vh;
+        }
+
+        .btn-custom {
+            padding: 12px 30px;
+            font-size: 18px;
+            border-radius: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container d-flex justify-content-center align-items-center hero text-center text-white">
+        <div>
+            <h1 class="display-4 fw-bold mb-3">Stay Updated with Business News</h1>
+            <p class="lead mb-4">
+                Get the latest business headlines from trusted sources across the United States.
+            </p>
+
+            <a href="/News/Index" class="btn btn-light btn-custom shadow">
+                View Latest News →
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
